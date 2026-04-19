@@ -1,0 +1,77 @@
+<!DOCTYPE html> <!-- tipo de documento html, automaticamente utiliza a versão mais recente -->
+
+<html lang="pt-br"> <!-- define a linguagem usada, apenas uma -->
+
+
+<head> <!-- abre o cabeçalho da pag de internet, "a parte de cima" -->
+
+	<meta charset = "utf-8"> <!-- comando que serve para definir a tabela de caracter a ser usada, com acentos para o portbr -->
+
+	<tittle> Programação Web CEFET </tittle> <!-- titulo da pagina -->
+
+</head> <!-- fecha o cabeçalho, necessário usar uma contrabarra pra fechar -->
+
+<body> <!-- abre a tag de corpo da pag -->
+
+	Programação CEFET no ano de 2026 <br>  <!-- será escrito na pag -->
+
+<h1> 
+	Ronaldinho gaúcho
+
+</h1>
+
+
+<h2>
+	Money Trees
+</h2>
+
+
+<h3>
+	Count Me Out
+</h3>
+
+<h4>
+	Pride
+</h4>
+
+<h5>
+	Bitch Dont Kill my Vibe
+</h5>
+
+
+<b> <i> Kendrick Lamar </b> </i>
+
+<hr>
+
+<a href= "https://store.steampowered.com/agecheck/app/632470/"> Site da página do jogo Disco Elysium na Steam </a> <br> <!--tag para referenciar determinados sites, é possível "dar um nome" para o link -->
+
+<img src = "discoelysium.jpg">
+<img src = "D:\j\imagens\rdr2.jpg" alt = "imagem não encontrada" style= "width:700px; height:800px;">
+
+<hr>
+
+
+<table> <br> <!-- tag para criar uma tabela -->
+	<caption> Disciplinas CEFET </caption> <br> <!-- tag para legenda da tabela -->
+	<tr> <br> <!--tag para table roll, que é a linha da coluna -->
+	<th> Nome </th> <br><!-- head do canecario -->
+	<th> Nota </th> <br>
+	<th> Aprovado </th> <br>
+	<th> Reprovado </th> <br>
+	</tr>
+	<tr>
+	<tb> Thierry </th>
+	<tb> 74 </th>
+	<tb> SIM </th>
+	</tr>
+	
+	
+
+	
+
+
+
+
+
+</body> <!-- fecha a tag de body da pag -->
+</html> <!-- fecha a tag html e finaliza o código -->

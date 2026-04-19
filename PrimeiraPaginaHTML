@@ -1,0 +1,105 @@
+<!DOCTYPE html> <!-- tipo de documento html, automaticamente utiliza a versão mais recente -->
+<html lang="pt-br"> <!-- define a linguagem usada, apenas uma -->
+
+
+<head> <!-- abre o cabeçalho da pag de internet, "a parte de cima" -->
+
+	<meta charset = "utf-8"> <!-- comando que serve para definir a tabela de caracter a ser usada, com acentos para o portbr -->
+
+	<tittle> Programação Web CEFET </tittle> <!-- titulo da pagina -->
+
+</head> <!-- fecha o cabeçalho, necessário usar uma contrabarra pra fechar -->
+
+<body> <!-- abre a tag de corpo da pag -->
+
+	Programação CEFET no ano de 2026 <br>  <!-- será escrito na pag -->
+
+<h1> 
+	Ronaldinho gaúcho
+
+</h1>
+
+<div class = "slides">
+<h2>
+	Money Trees
+	</ul>
+	</div>
+</h2>
+</slides>
+
+<h3>
+	Count Me Out
+</h3>
+
+<h4>
+	Pride
+</h4>
+
+<h5>
+	Bitch Dont Kill my Vibe
+</h5>
+
+
+<b> <i> Kendrick Lamar </b> </i>
+
+<hr>
+
+<a href= "imagemlegal.jpg"> Imagem Legal </a> <br> <!--tag para referenciar determinados sites, é possível "dar um nome" para o link -->
+
+<img src = "gato.webp">
+
+<hr>
+
+<body>
+
+<table> <br> <!-- tag para criar uma tabela -->
+	<caption> Disciplinas CEFET </caption> <br> <!-- tag para legenda da tabela -->
+	<tr> <br> <!--tag para table roll, que é a linha da coluna -->
+	<th> Nome </th> <br><!-- head do canecario -->
+	<th> Nota </th> <br>
+	<th> Aprovado </th> <br>
+	<th> Reprovado </th> <br>
+	</tr>
+	<tr>
+	<td> Thierry </th>
+	<td> 74 </th>
+	<td> Aprovado</th>
+	</tr>
+	<tr> 
+	<td> Arthur </th><br>
+	<td> 62 </th><br>
+	<td> aprovado </th><br>
+	</tr> 
+	<tr> 
+	<td> Ghilherme </th><br>
+	<td> 61 </th><br>
+	<td> Aprovado </th><br>
+	</tr>
+	<tr>
+	<td> Marcos </th><br>
+	<td> 58 </th><br>
+	<td> </th><br>
+	<td> Reprovado </th><br>
+	
+	
+	</body>
+	
+	<body>
+	<form method="GET" action"cadastro.php" name "form1">
+	nome: <input type="text" name"campo_nome"><br
+	senha: <input type="password" nome="campo_senha><br>
+
+	idade: <input type="radio" name="campo_idade" value="Maior"> Maior de 18<br>
+	       <input type="radio" name="campo_idade" value="Menor"> Menor de 18<br>
+	cursos: <input type="checkbox" name="campo_cursos[]" value="federal" > federal <br>
+	        <input type="checkbox" name="campo_cursos[]" value="particular" > Particular <br>
+			<input type="checkbox" name="campo_cursos[]" value="tecnica" > tecnica <br>
+			<input type="checkbox" name="campo_cursos[]" value="Pos Graducao" > Pos gravacao <br>
+	
+	<input type = "reset" value="Resetar">
+	<input type = "submit" value="salvar">
+	</form>
+	
+
+</body> <!-- fecha a tag de body da pag -->
+</html> <!-- fecha a tag html e finaliza o código -->

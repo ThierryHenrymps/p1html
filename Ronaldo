@@ -1,0 +1,22 @@
+
+
+	
+	<body>
+	<form method="GET" action"cadastro.php" name "form1">
+	nome: <input type="text" name"campo_nome"><br
+	senha: <input type="password" nome="campo_senha><br>
+
+	idade: <input type="radio" name="campo_idade" value="Maior"> Maior de 18<br>
+	       <input type="radio" name="campo_idade" value="Menor"> Menor de 18<br>
+	cursos: <input type="checkbox" name="campo_cursos[]" value="federal" > federal <br>
+	        <input type="checkbox" name="campo_cursos[]" value="particular" > Particular <br>
+			<input type="checkbox" name="campo_cursos[]" value="tecnica" > tecnica <br>
+			<input type="checkbox" name="campo_cursos[]" value="Pos Graducao" > Pos gravacao <br>
+	
+	<input type = "reset" value="Resetar">
+	<input type = "submit" value="salvar">
+	</form>
+	
+
+</body> <!-- fecha a tag de body da pag -->
+</html> <!-- fecha a tag html e finaliza o código -->
